@@ -38,7 +38,7 @@ button,a{-webkit-tap-highlight-color:transparent}
 .hero-meta span+span:before{content:"";display:inline-block;width:4px;height:4px;border-radius:50%;background:var(--red);margin:0 12px 2px 0}
 .hero-visual{height:430px;position:relative;overflow:hidden;background:#252525;border:1px solid #ffffff20}
 .hero-visual:after{content:"";position:absolute;inset:0;background:#1113;pointer-events:none}
-.hero-visual img{width:100%;height:100%;display:block;object-fit:cover;object-position:78% center}
+.hero-visual img{width:100%;height:100%;display:block;object-fit:contain;object-position:center;background:#252525}
 .visual-caption{position:absolute;z-index:2;bottom:22px;left:22px;right:22px;display:flex;align-items:center;gap:13px;padding:15px;background:#111d;border-left:3px solid var(--red);backdrop-filter:blur(8px)}
 .visual-caption>span{font:800 23px var(--display);color:#ef303a}
 .visual-caption strong,.visual-caption small{display:block}

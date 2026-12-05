@@ -23,13 +23,25 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Organization",
+    "@type": "LocalBusiness",
     "@id": "https://am-desentupidora.vercel.app/#business",
     "name": "AM Manutenção",
     "url": "https://am-desentupidora.vercel.app/",
     "telephone": "+5563992648492",
     "image": "https://am-desentupidora.vercel.app/assets/hero-atendimento.png",
     "description": "Desentupidora, serviços hidráulicos e elétricos em Palmas e região.",
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Serviços da AM Manutenção",
+      "itemListElement": [
+        {"@type":"Offer","itemOffered":{"@type":"Service","name":"Desentupimento"}},
+        {"@type":"Offer","itemOffered":{"@type":"Service","name":"Serviços hidráulicos"}},
+        {"@type":"Offer","itemOffered":{"@type":"Service","name":"Serviços elétricos"}},
+        {"@type":"Offer","itemOffered":{"@type":"Service","name":"Caça-vazamentos com geofone"}},
+        {"@type":"Offer","itemOffered":{"@type":"Service","name":"Limpeza de caixa d’água"}},
+        {"@type":"Offer","itemOffered":{"@type":"Service","name":"Limpeza de placas solares"}}
+      ]
+    },
     "areaServed": {
       "@type": "City",
       "name": "Palmas",
@@ -56,7 +68,6 @@
         <a href="#servicos">Serviços</a>
         <a href="#sobre">A empresa</a>
         <a href="#galeria">Galeria</a>
-        <a href="#depoimentos">Depoimentos</a>
         <a href="#atendimento">Área de atendimento</a>
         <a href="#contato">Contato</a>
       </nav>
@@ -69,7 +80,7 @@
       <div class="container hero-layout">
         <div class="hero-copy">
           <p class="eyebrow"><span></span> AM MANUTENÇÃO · PALMAS E REGIÃO</p>
-          <h1>Soluções completas para sua <em>casa, empresa ou condomínio.</em></h1>
+          <h1>Desentupidora em <em>Palmas e região.</em></h1>
           <p class="hero-description">Desentupimento, serviços hidráulicos e elétricos com atendimento direto e orçamento pelo WhatsApp.</p>
           <div class="hero-actions">
             <a class="button button-red whatsapp-link" href="#contato">Solicitar orçamento <span aria-hidden="true">↗</span></a>
